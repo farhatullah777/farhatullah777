@@ -2,9 +2,9 @@
 
 Senior Full-Stack Architect & AI Engineer. Founder of [TABSAP Software Company](https://tabsap.com).
 
-Nine years building production SaaS systems across Laravel, Next.js, React, Flutter, and Node.js. I architect backend infrastructure, design AI/ML integrations, and lead engineering for international clients across Saudi Arabia, Australia, Czech Republic, and Canada. Top Rated Plus on Upwork — top 3% of talent.
+Nine years building production SaaS systems across Laravel, Next.js, React, Flutter, and Node.js. I architect backend infrastructure, design AI/ML integrations, and lead engineering for international clients across Saudi Arabia, Australia, Czech Republic, USA, and Canada. Top Rated Plus on Upwork — top 3% of talent.
 
-Based in Pakistan / Saudi Arabia.
+Based in Pakistan.
 
 ---
 
